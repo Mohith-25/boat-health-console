@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* System fonts only: nothing is fetched from the internet. */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Consolas, "Liberation Mono", monospace;
+}
+
+html, body, #root { height: 100%; }
+body { color: var(--color-slate-200); font-family: var(--font-sans); }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
