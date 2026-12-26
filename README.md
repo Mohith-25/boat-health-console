@@ -2,6 +2,8 @@
 
 A live console for one unmanned boat. It tells a healthy sensor apart from one that is **silent**, **frozen** or sending **old data**, and it runs with the internet off.
 
+Demo video (6:29): [video/boat-health-console-demo.mp4](video/boat-health-console-demo.mp4)
+
 ## Run it
 
 ```bash
