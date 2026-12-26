@@ -1,0 +1,73 @@
+# One command starts everything:  docker compose up --build
+# Dashboard: http://localhost:8080   API: http://localhost:8000 (docs at /docs)
+# Secrets: copy .env.example to .env to set your own. With no JWT_SECRET a random
+# one is generated at each backend start (logins then end when the backend restarts).
+name: boat-health
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }  # logs cannot fill the disk on a long run
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: boat
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-boat}
+      POSTGRES_DB: boat
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U boat -d boat"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+    logging: *logging
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://boat:${POSTGRES_PASSWORD:-boat}@db:5432/boat
+      JWT_SECRET: ${JWT_SECRET:-}
+      INGEST_TOKEN: ${INGEST_TOKEN:-dev-ingest-token}
+      SIMULATOR_URL: http://simulator:9000
+      RETENTION_HOURS: "24"
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    logging: *logging
+
+  simulator:
+    build: ./simulator
+    environment:
+      INGEST_URL: http://backend:8000/ingest
+      INGEST_TOKEN: ${INGEST_TOKEN:-dev-ingest-token}
+      SIM_SEED: ${SIM_SEED:-42}
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:9000/status')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    # No published port: faults are only reachable through the API, which checks the operator role.
+    restart: unless-stopped
+    logging: *logging
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    logging: *logging
+
+volumes:
+  pgdata:
