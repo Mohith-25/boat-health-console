@@ -1,0 +1,4 @@
+# Shell scripts must keep Unix line endings, even in a clone made on Windows.
+* text=auto
+*.sh text eol=lf
+*.cmd text eol=crlf

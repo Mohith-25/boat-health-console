@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+.env
+*.log
+results/raw/
+.claude/
+*.tsbuildinfo
+.venv/
+.local/
+# AI-written working notes, not part of the submission
+AUDIT_REPORT.md
