@@ -1,0 +1,201 @@
+{
+  "silent": [
+    {
+      "sensor": "gps",
+      "trial": 1,
+      "delay_s": 2.802381992340088,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 2,
+      "delay_s": 2.620481014251709,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 3,
+      "delay_s": 2.9905669689178467,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 1,
+      "delay_s": 2.9773900508880615,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 2,
+      "delay_s": 3.042325019836426,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 3,
+      "delay_s": 2.980524778366089,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 1,
+      "delay_s": 1.726836919784546,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 2,
+      "delay_s": 1.7960929870605469,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 3,
+      "delay_s": 1.5596051216125488,
+      "missed": false,
+      "other_alerts": []
+    }
+  ],
+  "frozen": [
+    {
+      "sensor": "gps",
+      "trial": 1,
+      "delay_s": 3.894835948944092,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 2,
+      "delay_s": 3.925163984298706,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 3,
+      "delay_s": 3.749345064163208,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 1,
+      "delay_s": 58.93958806991577,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 2,
+      "delay_s": 59.78678798675537,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 3,
+      "delay_s": 59.96080493927002,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 1,
+      "delay_s": 1.2354810237884521,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 2,
+      "delay_s": 1.0451490879058838,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 3,
+      "delay_s": 1.0283880233764648,
+      "missed": false,
+      "other_alerts": []
+    }
+  ],
+  "link_lost": [
+    {
+      "trial": 1,
+      "delay_s": 2.5680580139160156,
+      "missed": false
+    },
+    {
+      "trial": 2,
+      "delay_s": 2.559299945831299,
+      "missed": false
+    },
+    {
+      "trial": 3,
+      "delay_s": 2.5659279823303223,
+      "missed": false
+    }
+  ],
+  "stale_burst": [
+    {
+      "trial": 1,
+      "delay_s": 0.9716169834136963,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.46,
+        "late_count": 232
+      },
+      "other_alerts": []
+    },
+    {
+      "trial": 2,
+      "delay_s": 0.9925329685211182,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.42,
+        "late_count": 231
+      },
+      "other_alerts": []
+    },
+    {
+      "trial": 3,
+      "delay_s": 0.9851589202880859,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.4,
+        "late_count": 228
+      },
+      "other_alerts": []
+    }
+  ],
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "python": "3.13.9"
+  }
+}

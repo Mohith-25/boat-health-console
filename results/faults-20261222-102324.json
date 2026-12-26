@@ -1,0 +1,325 @@
+{
+  "silent": [
+    {
+      "sensor": "gps",
+      "trial": 1,
+      "delay_s": 2.75296688079834,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 2,
+      "delay_s": 3.054685115814209,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 3,
+      "delay_s": 3.1739580631256104,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 4,
+      "delay_s": 2.82944393157959,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 5,
+      "delay_s": 3.0026490688323975,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 1,
+      "delay_s": 3.0223228931427,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 2,
+      "delay_s": 2.8704071044921875,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 3,
+      "delay_s": 2.892752170562744,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 4,
+      "delay_s": 2.9367728233337402,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 5,
+      "delay_s": 2.882140874862671,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 1,
+      "delay_s": 1.1237940788269043,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 2,
+      "delay_s": 1.1264457702636719,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 3,
+      "delay_s": 1.0696861743927002,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 4,
+      "delay_s": 1.1153578758239746,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 5,
+      "delay_s": 1.125972032546997,
+      "missed": false,
+      "other_alerts": []
+    }
+  ],
+  "frozen": [
+    {
+      "sensor": "gps",
+      "trial": 1,
+      "delay_s": 3.465648889541626,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 2,
+      "delay_s": 3.218255043029785,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 3,
+      "delay_s": 3.839536190032959,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 4,
+      "delay_s": 4.157603979110718,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "gps",
+      "trial": 5,
+      "delay_s": 3.9761621952056885,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 1,
+      "delay_s": 53.002296924591064,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 2,
+      "delay_s": 57.919427156448364,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 3,
+      "delay_s": 58.10956001281738,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 4,
+      "delay_s": 57.77802395820618,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "battery",
+      "trial": 5,
+      "delay_s": 60.15432691574097,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 1,
+      "delay_s": 0.6712000370025635,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 2,
+      "delay_s": 0.6539900302886963,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 3,
+      "delay_s": 0.42075109481811523,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 4,
+      "delay_s": 0.6761319637298584,
+      "missed": false,
+      "other_alerts": []
+    },
+    {
+      "sensor": "motion",
+      "trial": 5,
+      "delay_s": 0.4351329803466797,
+      "missed": false,
+      "other_alerts": []
+    }
+  ],
+  "link_lost": [
+    {
+      "trial": 1,
+      "delay_s": 2.1478230953216553,
+      "missed": false
+    },
+    {
+      "trial": 2,
+      "delay_s": 2.4474050998687744,
+      "missed": false
+    },
+    {
+      "trial": 3,
+      "delay_s": 2.423598051071167,
+      "missed": false
+    },
+    {
+      "trial": 4,
+      "delay_s": 2.450613021850586,
+      "missed": false
+    },
+    {
+      "trial": 5,
+      "delay_s": 2.2933390140533447,
+      "missed": false
+    }
+  ],
+  "stale_burst": [
+    {
+      "trial": 1,
+      "delay_s": 0.41819214820861816,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.42,
+        "late_count": 231
+      },
+      "other_alerts": []
+    },
+    {
+      "trial": 2,
+      "delay_s": 0.7820959091186523,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.37,
+        "late_count": 230
+      },
+      "other_alerts": []
+    },
+    {
+      "trial": 3,
+      "delay_s": 0.6943011283874512,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.44,
+        "late_count": 229
+      },
+      "other_alerts": []
+    },
+    {
+      "trial": 4,
+      "delay_s": 0.46247005462646484,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.21,
+        "late_count": 225
+      },
+      "other_alerts": []
+    },
+    {
+      "trial": 5,
+      "delay_s": 0.6357419490814209,
+      "missed": false,
+      "details": {
+        "sensors": [
+          "battery",
+          "gps",
+          "motion"
+        ],
+        "max_lag_s": 12.4,
+        "late_count": 230
+      },
+      "other_alerts": []
+    }
+  ],
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "python": "3.13.9"
+  }
+}
